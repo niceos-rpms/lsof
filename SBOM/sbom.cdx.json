@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://people.freebsd.org/~abe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "lsof",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lsof"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.99.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "80285185f6119a73251324a21279dd7b06c2c0ee835f6d89f7506be58c23100f"
+        }
+      ],
+      "purl": "pkg:rpm/lsof@4.99.5-1",
+      "type": "library",
+      "version": "4.99.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4682c2491ec8b3d62f84e135afc1d9ead1bad5f034b50716f0c3826a4ee7d229"
+        }
+      ],
+      "name": "lsof-4.99.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lsof-4.99.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://people.freebsd.org/~abe"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "lsof",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lsof"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.99.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "80285185f6119a73251324a21279dd7b06c2c0ee835f6d89f7506be58c23100f"
+        }
+      ],
+      "purl": "pkg:rpm/lsof@4.99.5-1",
+      "type": "library",
+      "version": "4.99.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

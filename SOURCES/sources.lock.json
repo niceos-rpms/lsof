@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "lsof-4.99.5.tar.gz",
+      "gost12": "699e5fc5b8b165c46d50b4ce5bd2c310cc586546c6d72be8dacd8be930c376a5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lsof-4.99.5.tar.gz",
+      "remote_url": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz",
+      "sha256": "4682c2491ec8b3d62f84e135afc1d9ead1bad5f034b50716f0c3826a4ee7d229",
+      "size": 1139280,
+      "token": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz",
+      "wanted": "lsof-4.99.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lsof",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.99.5-1",
+    "name": "lsof",
+    "release": "1",
+    "version": "4.99.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lsof.spec",
+    "gost12": "261700667a842715d3400d4d88a7c0752d2f281b096f19d4f3ae854540b9b083",
+    "preprocessed_sha256": "43c32bf41edb71ed0319f62c1994ea573550e9834a1cdf943e40f2220dd54bbc",
+    "sha256": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6"
+  }
+}

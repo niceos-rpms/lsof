@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:lsof-org:lsof:*:*:*:*:*:*:*:*",
+      "reason": "github lsof-org/lsof"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lsof:lsof:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libtirpc-devel"
+    ],
+    "Requires": [
+      "libtirpc",
+      "lsof = 4.99.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lsof@4.99.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "80285185f6119a73251324a21279dd7b06c2c0ee835f6d89f7506be58c23100f",
+  "metadata_format": 2,
+  "package_dir": "lsof",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lsof.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lsof-4.99.5.tar.gz",
+        "gost12": "699e5fc5b8b165c46d50b4ce5bd2c310cc586546c6d72be8dacd8be930c376a5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lsof-4.99.5.tar.gz",
+        "remote_url": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz",
+        "sha256": "4682c2491ec8b3d62f84e135afc1d9ead1bad5f034b50716f0c3826a4ee7d229",
+        "size": 1139280,
+        "token": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz",
+        "wanted": "lsof-4.99.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.99.5-1",
+    "gost12": "261700667a842715d3400d4d88a7c0752d2f281b096f19d4f3ae854540b9b083",
+    "license": "BSD",
+    "name_tag": "lsof",
+    "preprocessed_sha256": "43c32bf41edb71ed0319f62c1994ea573550e9834a1cdf943e40f2220dd54bbc",
+    "release": "1",
+    "sha256": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6",
+    "summary": "List of open files",
+    "url": "https://people.freebsd.org/~abe",
+    "version": "4.99.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "lsof-org/lsof"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "people.freebsd.org"
+    ]
+  }
+}
