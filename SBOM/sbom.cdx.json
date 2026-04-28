@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.99.5-1"
+          "value": "4.99.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6"
+          "value": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "80285185f6119a73251324a21279dd7b06c2c0ee835f6d89f7506be58c23100f"
+          "value": "240545efef765437a694a7fe5ef1431ccf52d01308b045fafee10a67a9b4c874"
         }
       ],
-      "purl": "pkg:rpm/lsof@4.99.5-1",
+      "purl": "pkg:rpm/lsof@4.99.6-1",
       "type": "library",
-      "version": "4.99.5-1"
+      "version": "4.99.6-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4682c2491ec8b3d62f84e135afc1d9ead1bad5f034b50716f0c3826a4ee7d229"
+          "content": "6081dedf841cd61f8a022ff7cbe04ed78918a47dea3c39528c8571474167aa0f"
         }
       ],
-      "name": "lsof-4.99.5.tar.gz",
+      "name": "lsof-4.99.6.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/lsof-org/lsof/releases/download/4.99.5/lsof-4.99.5.tar.gz"
+          "value": "https://github.com/lsof-org/lsof/releases/download/4.99.6/lsof-4.99.6.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "lsof-4.99.5.tar.gz"
+          "value": "lsof-4.99.6.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.99.5-1"
+          "value": "4.99.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "a733202700fe4f0e15c4372f1653e6b4cd168e9c08462585b8a71cf4592265a6"
+          "value": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "80285185f6119a73251324a21279dd7b06c2c0ee835f6d89f7506be58c23100f"
+          "value": "240545efef765437a694a7fe5ef1431ccf52d01308b045fafee10a67a9b4c874"
         }
       ],
-      "purl": "pkg:rpm/lsof@4.99.5-1",
+      "purl": "pkg:rpm/lsof@4.99.6-1",
       "type": "library",
-      "version": "4.99.5-1"
+      "version": "4.99.6-1"
     },
     "tools": [
       {
