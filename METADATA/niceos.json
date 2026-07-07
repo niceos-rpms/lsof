@@ -13,11 +13,12 @@
   ],
   "dependencies_from_spec": {
     "BuildRequires": [
+      "groff",
       "libtirpc-devel"
     ],
     "Requires": [
       "libtirpc",
-      "lsof = 4.99.6-1"
+      "lsof = 4.99.7-1"
     ]
   },
   "generator": {
@@ -26,7 +27,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/lsof@4.99.6-1"
+    "purl_rpm": "pkg:rpm/lsof@4.99.7-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -36,13 +37,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "240545efef765437a694a7fe5ef1431ccf52d01308b045fafee10a67a9b4c874",
+  "lock_sha256": "5678a022c747fd2a36804427c5516a8906321cc609b4c1c94386f85664c46377",
   "metadata_format": 2,
   "package_dir": "lsof",
   "package_dir_policy": "spec-basename",
@@ -64,16 +65,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "lsof-4.99.6.tar.gz",
-        "gost12": "d38773163b1654f53d8ff084ada93deeef1fc019554d8e9db3ba10d1333e9af7",
+        "dst_name": "lsof-4.99.7.tar.gz",
+        "gost12": "f96957d38e7400afe3be884e2a707e09337e34f3a75dfbd8aa35541e5fcc1cc8",
         "index": 0,
         "kind": "Source",
-        "pool_path": "lsof-4.99.6.tar.gz",
-        "remote_url": "https://github.com/lsof-org/lsof/releases/download/4.99.6/lsof-4.99.6.tar.gz",
-        "sha256": "6081dedf841cd61f8a022ff7cbe04ed78918a47dea3c39528c8571474167aa0f",
-        "size": 1145434,
-        "token": "https://github.com/lsof-org/lsof/releases/download/4.99.6/lsof-4.99.6.tar.gz",
-        "wanted": "lsof-4.99.6.tar.gz"
+        "pool_path": "lsof-4.99.7.tar.gz",
+        "remote_url": "https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz",
+        "sha256": "4a10391aab0b8ce1f539e82a1966693b2a6cf225972a6504ebb7ec4fa71675de",
+        "size": 1155622,
+        "token": "https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz",
+        "wanted": "lsof-4.99.7.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -82,16 +83,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "4.99.6-1",
-    "gost12": "397d8e519f24e0395066584017db98a8b91cbb8ed34296cf6575dd8d0ce8881b",
+    "evr": "4.99.7-1",
+    "gost12": "17343cec0916f9967e9ca30791ceeaec6446037d5bcd0037799fa4d17ad0beb9",
     "license": "BSD",
     "name_tag": "lsof",
-    "preprocessed_sha256": "94a6dbf8d3922bee10e9f6578f38bda0c350d3720c65d4abd9cb01aa9aff1cee",
+    "preprocessed_sha256": "59e39210c3fab51161cf0c3e36e11c2eeb88aad7b4cc58b79192acbffeb41e33",
     "release": "1",
-    "sha256": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0",
+    "sha256": "ae6f2291305b34fcecae4358dbc9d48a1a38321aef6dc65215711c43b5cd0edf",
     "summary": "List of open files",
     "url": "https://people.freebsd.org/~abe",
-    "version": "4.99.6"
+    "version": "4.99.7"
   },
   "upstream_hints": {
     "github": [

@@ -1,5 +1,14 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:lsof-4.99.7.tar.gz",
+    "orphans_kept:1",
+    "sources_sha256_written",
+    "sources_extra_sha256_written",
+    "sources_gost_written",
+    "sources_extra_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "lsof",
     "package_fields": {
@@ -10,8 +19,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "4.99.6-1",
-        "old": "4.99.6-1"
+        "new": "4.99.7-1",
+        "old": "4.99.7-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +33,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "4.99.6",
+        "changed": true,
+        "new": "4.99.7",
         "old": "4.99.6"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "lsof-4.99.7.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "lsof-4.99.6.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0",
+      "changed_vs_lock": true,
+      "dst_sha256": "ae6f2291305b34fcecae4358dbc9d48a1a38321aef6dc65215711c43b5cd0edf",
       "exists_in_core": true,
-      "new_sha256": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0",
+      "new_sha256": "ae6f2291305b34fcecae4358dbc9d48a1a38321aef6dc65215711c43b5cd0edf",
       "old_lock_sha256": "375cda6addf77d4583ef75130cd614da4cde5de2cea8b993bbcc72136ba5d4f0"
     },
     "spec_file": "lsof.spec",
@@ -59,5 +70,5 @@
   },
   "mode": "update",
   "package": "lsof",
-  "run_id": "20260707T075946Z"
+  "run_id": "20260707T080713Z"
 }
