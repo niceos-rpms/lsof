@@ -1,5 +1,5 @@
 Name:           lsof
-Version:        4.99.6
+Version:        4.99.7
 Release:        1%{?dist}
 Summary:        List of open files
 Summary(ru):    Список открытых файлов
@@ -14,6 +14,7 @@ BugURL:         https://bugs.niceos.ru/
 VCS:            https://specs.niceos.ru/rmps/%{name}
 
 BuildRequires:  libtirpc-devel
+BuildRequires:  groff
 
 Requires:       libtirpc
 
@@ -77,6 +78,11 @@ rm -rf %{buildroot}/*
 %{_libdir}/liblsof.so
 
 %changelog
+* Tue Jul 07 2026 NiceOS Team <support@niceos.ru> - 4.99.7-1
+- EN: Update to upstream version 4.99.7.
+- RU: Обновление до upstream-версии 4.99.7.
+
+
 * Tue Apr 28 2026 ООО "НАЙС СОФТ ГРУПП" <niceos@ncsgp.ru> - 4.99.6-1
 - EN: - Update to version 4.99.6 with FreeBSD 15 compatibility, AIX dialect fixes, and Solaris NFS header updates
 - RU: - Обновление до версии 4.99.6 с поддержкой FreeBSD 15, исправлениями для AIX и обновлениями заголовков Solaris NFS

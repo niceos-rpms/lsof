@@ -23,7 +23,7 @@
     "dir": "lsof",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "4.99.6-1",
+    "evr": "4.99.7-1",
     "name": "lsof",
     "release": "1",
     "version": "4.99.6"
